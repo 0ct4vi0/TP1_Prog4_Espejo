@@ -1,0 +1,40 @@
+POST http://127.0.0.1:8000/items/
+Content-Type: application/json
+Accept: application/json
+
+# Response body
+{
+  "name": "Laptop",
+  "description": "una computadora de sobremesa",
+  "price": 1200.0,
+  "tax":120.0
+}
+
+# --------------------------------------------------
+###
+
+PUT  http://127.0.0.1:8000/items/1
+Content-Type: application/json
+Accept: application/json
+
+# Response body
+{
+  "name": "Laptop",
+  "description": "una computadora de sobremesa",
+  "price": 1200.0,
+  "tax":120.0
+}
+# --------------------------------------------------
+###
+
+PUT  http://127.0.0.1:8000/items/2?q=modo_debug
+Content-Type: application/json
+Accept: application/json
+
+# Response body
+{
+  "name": " Monitor",
+  "description": "27 pulgadas",
+  "price": 300.0,
+  "tax":20.0
+}

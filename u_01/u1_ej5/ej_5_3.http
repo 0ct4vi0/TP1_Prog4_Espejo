@@ -1,0 +1,17 @@
+### OK: sin query(usa defoult
+### limit =100, offset=0, order by="created at, tags=[]
+
+GET  http://127.0.0.1:8000/items/
+Accept: application/json
+
+### OK: limit y ofset validos
+
+GET  http://127.0.0.1:8000/items/?limit=20&offset=40
+Accept: application/json
+
+### OK: order_by validos
+
+GET  http://127.0.0.1:8000/items/?order_by=updated_at
+Accept: application/json
+
+

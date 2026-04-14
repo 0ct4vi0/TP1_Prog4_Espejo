@@ -1,0 +1,15 @@
+### metodo GET sin parametro opcional 
+GET http://127.0.0.1:8000/items/
+Accept: application/json
+
+### metodo GET con  parametro opcional 
+GET http://127.0.0.1:8000/items/?q=abc
+Accept: application/json
+
+### metodo GET sin parametro opcional  valido (menor a 3) = error 422
+GET http://127.0.0.1:8000/items/?q=ab
+Accept: application/json
+
+### metodo GET con  parametro opcional demasiado largo
+GET http://127.0.0.1:8000/items/?q=abffffffffffffffffffffffffffffffffffffffffffffffffffffff
+Accept: application/json

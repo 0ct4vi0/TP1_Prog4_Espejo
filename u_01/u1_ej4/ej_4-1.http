@@ -1,0 +1,12 @@
+#Ejercicio 1
+POST http://127.0.0.1:8000/items/
+Content-Type: application/json
+
+# Request Body
+
+{
+  "name": "PC",
+  "description": "pc de escritorio",
+  "price": 1220.5,
+  "tax": 130.60
+}

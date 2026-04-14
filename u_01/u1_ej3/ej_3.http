@@ -1,0 +1,55 @@
+#Ejercicio 1
+curl -X 'GET' \
+  'http://127.0.0.1:8000/items/' \
+  -H 'accept: application/json'
+
+###
+
+curl -X 'GET' \
+  'http://127.0.0.1:8000/items/?skip=1&limit=1' \
+  -H 'accept: application/json'
+
+###
+#ejercicio 2
+
+# consulta sin query opcional
+
+GET http://127.0.0.1:8000/items/abc 
+Accept: application/json
+
+#consulta con query opcional:
+###
+
+GET http://127.0.0.1:8000/items/abc?q=hpla 
+Accept: application/json
+
+### ---------------------------------------------------------
+
+### peticion sin q opcionales (default)
+GET http://127.0.0.1:8000/users/4/items/abc
+Accept: application/json
+
+###
+# peticion con q opcional
+GET http://127.0.0.1:8000/users/4/items/abc?q=hola
+Accept: application/json
+
+### 
+# peticion con short true
+GET http://127.0.0.1:8000/users/4/items/abc?q=hola&short=true
+Accept: application/json
+
+###
+# peticion con short false
+GET http://127.0.0.1:8000/users/4/items/abc?q=hola&short=false
+Accept: application/json
+
+###
+#  peticion con el valor requerido
+GET http://127.0.0.1:8000/item/5?needy=abc
+Accept: application/json
+
+###
+# peticion sin el valor requerido (error 422)
+GET http://127.0.0.1:8000/item/5
+Accept: application/json

@@ -1,0 +1,35 @@
+# Metodo get con todo OK
+
+GET http://127.0.0.1:8000/items/10?q=hola
+Accept: application/json
+
+###
+# Metodo get con el id en el limite permitido
+
+GET http://127.0.0.1:8000/items/1000?q=hola
+Accept: application/json
+
+###
+# Error 422: falta de la q (pasa porque es requerido)
+
+GET http://127.0.0.1:8000/items/1000
+Accept: application/json
+
+
+###
+# Error 422: El id debe ser mayor a 0
+
+GET http://127.0.0.1:8000/items/0?q=hola
+Accept: application/json
+
+###
+# Error 422: El id no debe ser mayor a 1000
+
+GET http://127.0.0.1:8000/items/1010?q=hola
+Accept: application/json
+
+###
+# Error 422: El id debe ser de tipo int
+
+GET http://127.0.0.1:8000/items/abc?q=hola
+Accept: application/json

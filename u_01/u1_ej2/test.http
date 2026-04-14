@@ -1,0 +1,35 @@
+# curl -X 'GET' \
+#   'http://127.0.0.1:8000/items/25' \
+#   -H 'accept: application/json'
+
+
+### ejemplo 2
+
+# curl -X 'GET' \
+#   'http://127.0.0.1:8000/user/me' \
+#   -H 'accept: application/json'
+
+# ###
+
+# curl -X 'GET' \
+#   'http://127.0.0.1:8000/user/4' \
+#   -H 'accept: application/json'
+
+
+#Ejemplo 3
+
+curl -X 'GET' \
+  'http://127.0.0.1:8000/models/alexnet' \
+  -H 'accept: application/json'
+
+###
+
+curl -X 'GET' \
+  'http://127.0.0.1:8000/models/resent' \
+  -H 'accept: application/json'
+
+###
+
+curl -X 'GET' \
+  'http://127.0.0.1:8000/models/lenet' \
+  -H 'accept: application/json'
